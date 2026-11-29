@@ -53,7 +53,7 @@
       <p><sub>타이머·포인트·인증 서버, Flutter 타이머 화면, 배포를 맡았습니다. (GDG GCP 스터디 3위)</sub></p>
       <ul>
         <li>앱 완성 전 <b>Postman 시나리오</b>(그룹 생성~완료)로 오류 수정</li>
-        <li>GCP → AWS Lambda 재배포 중</li>
+        <li>GCP → AWS Lambda 재배포 - 그룹 기능 구현중</li>
       </ul>
       <p align="center"><code>Express</code> <code>Prisma</code> <code>Flutter</code> <code>GCP</code></p>
       <p align="center"><b>🚀 배포됨 · 배포 링크</b><br><sub>https://zeus-on.web.app</sub></p>
