@@ -24,7 +24,7 @@
       <p align="center"><b>좋아하는 J-POP 가수·애니의<br>내한 공연, 방영 일정, 소식을 모아<br>알려주는 서비스</b></p>
       <p><sub>정보를 자동으로 모으는 수집 서버를 만들어 미니 PC에 배포했습니다.</sub></p>
       <ul>
-        <li>4개 소스 실수집 확인<br>(애니시아 139 · KOPIS 9 · TMDB 4 · X 10건)</li>
+        <li>4개 소스 실수집 확인<br>(애니시아 139 · KOPIS 9 · TMDB 24 · X 10건)</li>
         <li>버그를 일부러 넣어 <b>테스트가 깨지는지</b> 검증</li>
         <li>X API <b>예산 없으면 요청 차단</b></li>
       </ul>
@@ -33,7 +33,7 @@
     </td>
     <td width="33%" valign="top">
       <p align="center"><img src="./assets/gelgo.png" width="64" alt="걸고" /></p>
-      <h3 align="center">걸고 (Gelgo)</h3>
+      <h3 align="center">걸고 (Geolgo)</h3>
       <p align="center"><sub>팀장 · 소프트웨어공학 1조</sub></p>
       <p align="center"><b>보호자와 자녀가 약속한<br>앱 사용 시간을 토큰으로 관리하고<br>다 쓰면 잠그는 Android 앱</b></p>
       <p><sub>팀장으로서 사용 시간 차감·잠금 로직과 정합성 검증을 맡았습니다.</sub></p>
@@ -91,7 +91,7 @@
 | 구분 | 내용 |
 |---|---|
 | **역할** | 타 학교 연합 팀(개발 2명) 개발팀장 · Claude Code로 구현, 무엇을 만들지와 검증은 직접 |
-| **배포** | 미니 PC 가동 중(2026-11-30 00:19 첫 수집) · 애니시아 방영 일정 139건(작품 70개) · TMDB 4건 · KOPIS 내한 공연 9건 · X 게시글 10건 *(애니메이트·애니플러스·라프텔 수집기는 구현만, 미가동)* |
+| **배포** | 미니 PC 가동 중(2026-11-30 00:19 첫 수집) · 애니시아 방영 일정 139건(작품 70개) · TMDB 24건 · KOPIS 내한 공연 9건 · X 게시글 10건 · 애니시아·TMDB는 스케줄러가 정시에 자동 실행(05:00·05:30 확인) *(애니메이트·애니플러스·라프텔 수집기는 구현만, 미가동)* |
 | **검증** | 실패 케이스 먼저 정의 → 일부러 버그 주입 → 테스트가 깨지는지 확인 · TMDB 키가 로그에 남는 문제 발견·수정 · 테스트 212개 |
 | **링크** | [status 화면](https://miroyiro-sc.tail0f3609.ts.net/status) *(읽기 전용, 선발기간 한정 공개)* · [수집 서버 레포](https://github.com/miroyiro/mryr_sc) · [BE](https://github.com/miroyiro/mryr_be) · [FE](https://github.com/miroyiro/mryr_fe) |
 
