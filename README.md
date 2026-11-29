@@ -5,11 +5,6 @@
   <sub>좋아하는 걸 만드는 마음엔 끝이 없으니까, 제가 필요했던 것들을 직접 만들어 왔습니다.</sub>
 </p>
 
-<p align="center">
-  <a href="mailto:ddingjuko@gmail.com"><img src="https://img.shields.io/badge/Mail-ddingjuko@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/myoungjugo"><img src="https://img.shields.io/badge/GitHub-myoungjugo-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
-
 <br>
 
 ## 🚀 Projects
