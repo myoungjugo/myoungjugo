@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  좋아하는 걸 만드는 마음엔 끝이 없으니까, 제가 필요했던 것들을 직접 만들어 왔습니다.
+  좋아하는 걸 만드는 마음엔 끝이 없으니까
 </p>
 
 <p align="center">
@@ -21,7 +21,7 @@
       <p align="center"><img src="./assets/miroyiro.png" width="64" alt="MIROYIRO" /></p>
       <h3 align="center">MIROYIRO</h3>
       <p align="center"><sub>개발팀장 · 2026</sub></p>
-      <p align="center"><b>좋아하는 J-POP 가수·애니의<br>내한 공연, 방영 일정, 소식을 모아<br>알려주는 서비스</b></p>
+      <p align="center"><b>팔로우한 J-POP 가수·애니의<br>내한 공연, 방영 일정, 소식을 모아<br>알려주는 서비스</b></p>
       <p><sub>정보를 자동으로 모으는 수집 서버를 만들어 미니 PC에 배포했습니다.</sub></p>
       <ul>
         <li>4개 소스 실수집 확인<br>(애니시아 139 · KOPIS 9 · TMDB 24 · X 10건)</li>
